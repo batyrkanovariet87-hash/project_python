@@ -1,0 +1,2 @@
+a="programmingPython"
+print(a[-])

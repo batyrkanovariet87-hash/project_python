@@ -1,0 +1,2 @@
+name= "Ariet"
+print (name)

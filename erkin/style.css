@@ -1,0 +1,9 @@
+img{
+    width: 300;
+    padding: 20px;
+}
+
+div{
+    display: flex;
+    padding: 20px;
+}
